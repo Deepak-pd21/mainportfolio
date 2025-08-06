@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+
+    <!--css link-->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!--fontawesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Ma+Shan+Zheng&family=New+Rocker&family=Oswald:wght@200..700&family=Permanent+Marker&family=Playwrite+PL:wght@100..400&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--animate style-->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!--AOS animation-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="container">
+      <!--navbar-->
+      <nav>
+        <!--logo-->
+        <img class="logo" src="./images/icon.avif" alt="No image" />
+        <!--links-->
+        <ul>
+          <li class="list-items"><a class="links" href="#home">Home</a></li>
+          <li class="list-items"><a class="links" href="#about">About</a></li>
+          <li class="list-items"><a class="links" href="#skill">Skill</a></li>
+          <li class="list-items">
+            <a class="links" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <!--home-->
+      <section id="home">
+        <div class="home-content">
+          <h1 class="animate__animated animate__backInDown" id="username">
+            I'M DEEPAK<span id="lname"> P D</span>
+          </h1>
+          <p id="user-details">
+            This is my official portfolio website to showcase my journey <br />
+            and work in Software Development.
+          </p>
+          <a id="download" href="./images/resume.pdf" download>VIEW BROCHURE</a>
+        </div>
+        <div class="home-img">
+          <!--shape-->
+          <img class="group1" id="shape" src="./images/bg.png" alt="shape" />
+          <!--girl-->
+          <img class="group1" id="boy" src="./images/boy.png" alt="boy" />
+        </div>
+      </section>
+      <!--about-->
+      <section id="about">
+        <div class="sectionhead">
+          <h2 class="mainHead">About Me</h2>
+          <span class="subHead">Introduction</span>
+        </div>
+        <div class="aboutBody">
+          <div
+            data-aos="fade-right"
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine"
+            class="aboutImg"
+          >
+            <img class="img1" src="./images/ABOUTME.jpeg" alt="about me" />
+          </div>
+          <div class="aboutContent">
+            <p>
+              Hi, I'm DEEPAK.P.D, I'm currently specializing in MEARN Stack
+              Development,<br />
+              building dynamic and responsive web applications using MongoDB,
+              Express.js,<br />
+              Angular.js, React, and Node.js.
+            </p>
+            <div class="information">
+              <div class="inforBox">
+                <i class="fa-solid fa-user"></i>
+                <span>DEEPAK.P.D</span>
+              </div>
+              <div class="inforBox">
+                <i class="fa-solid fa-phone"></i>
+                <span>9876543201</span>
+              </div>
+              <div class="inforBox">
+                <i class="fa-solid fa-envelope"></i>
+                <span>dpddeepak501@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--skills-->
+      <section id="skill">
+        <div class="sectionhead">
+          <h2 class="mainHead">Skills</h2>
+          <span class="subHead">My Skills</span>
+        </div>
+        <div class="skillContent">
+          <div class="progressBars">
+            <!--new-->
+            <div class="bars">
+              <h3 class="barHead">HTML</h3>
+              <span class="barPercent">80%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar HTML"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+            <!--new-->
+            <div class="bars">
+              <h3 class="barHead">CSS</h3>
+              <span class="barPercent">80%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar CSS"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+            <!--portrait div-->
+            <div class="bars">
+              <h3 class="barHead">MongoDB</h3>
+              <span class="barPercent">50%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar MongoDB"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+            <!--landscape-->
+            <div class="bars">
+              <h3 class="barHead">Express</h3>
+              <span class="barPercent">50%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar Express"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+            <!--editing-->
+            <div class="bars">
+              <h3 class="barHead">Angular</h3>
+              <span class="barPercent">50%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar Angular"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+            <!--wildlife-->
+            <div class="bars">
+              <h3 class="barHead">React</h3>
+              <span class="barPercent">50%</span>
+              <div class="baseBar"></div>
+              <div
+                class="baseBar React"
+                data-aos="zoom-in-right"
+              ></div>
+            </div>
+          </div>
+          <div class="skillImage">
+            <img
+              data-aos="zoom-in-left"
+              class="mySkill"
+              src="./images/wallpaper.jpg"
+              alt="Skills"
+            />
+          </div>
+        </div>
+      </section>
+      <!--contact-->
+      <section id="contact">
+        <div class="sectionhead">
+          <h2 class="mainHead">Contacts</h2>
+          <span class="subHead">My Contacts</span>
+        </div>
+        <div class="iconCollection">
+          <!--linkedin-->
+          <div class="icon">
+            <a
+              href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin-in brands"></i
+            ></a>
+          </div>
+          <!--github-->
+          <div class="icon">
+            <a href="https://github.com/Deepak-pd21" target="_blank"
+              ><i class="fa-brands fa-github brands"></i
+            ></a>
+          </div>
+          <!--twitter-->
+          <div class="icon">
+            <a
+              href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+              target="_blank"
+              ><i class="fa-brands fa-twitter brands"></i
+            ></a>
+          </div>
+          <!--whatsapp-->
+          <div class="icon">
+            <a
+              href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+              target="_blank"
+              ><i class="fa-brands fa-whatsapp brands"></i
+            ></a>
+          </div>
+          <!--facebook-->
+          <div class="icon">
+            <a
+              href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+              target="_blank"
+              ><i class="fa-brands fa-facebook-f brands"></i
+            ></a>
+          </div>
+          <!--instagram-->
+          <div class="icon">
+            <a
+              href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile"
+              target="_blank"
+              ><i class="fa-brands fa-instagram brands"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <!--footer-->
+      <footer>
+        <p id="copyright">
+          &copy; Maria Joe Photography Portfolio - June 2025, &reg; All Rights
+          Reserved
+        </p>
+        <div class="icon upArrow">
+          <a href="#container"><i class="fa-solid fa-angle-up brands"></i></a>
+        </div>
+      </footer>
+    </div>
+    <!--AOS animation script-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
